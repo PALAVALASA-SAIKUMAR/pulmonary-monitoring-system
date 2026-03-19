@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+alert_log.csv
+
+# OS
+.DS_Store
+Thumbs.db
